@@ -1,0 +1,183 @@
+{
+  "home": {
+    "name": "Krishna Kasabwala",
+    "location": "Surat, India",
+    "headline": "Hi, I’m Krishna\nKasabwala.",
+    "intro": "IT student building AI tools and web apps.",
+    "photo": "",
+    "background": "/hills.webp",
+    "projectsButton": "View projects",
+    "resumeButton": "Download CV",
+    "featuredTitle": "Featured projects",
+    "allProjects": "View all projects",
+    "showFeatured": true
+  },
+  "about": {
+    "title": "About me",
+    "bio": "I’m an Information Technology student in Surat, Gujarat. I like working on the parts of an app where people make decisions, from choosing a restaurant to checking a source behind an AI answer.\n\nI’m currently exploring document retrieval, language model evaluation and backend development with Python.",
+    "skillsTitle": "Technical skills",
+    "educationTitle": "Education",
+    "experienceTitle": "Experience",
+    "certificatesTitle": "Certificates"
+  },
+  "projects": [
+    {
+      "id": "evidence",
+      "title": "EvidenceDesk",
+      "category": "AI",
+      "stack": "Python · FastAPI · LLMs",
+      "summary": "Search local documents and check the passages behind an AI answer.",
+      "idea": "A student looking for a laptop loan policy should be able to see exactly where the answer comes from. EvidenceDesk indexes text files and brings the matching passages back to the reader.",
+      "process": "Local search works without an API key. An optional language model selects search terms and writes a response with citations. Uploading a file with the same name replaces the old source.",
+      "notes": "A question about keeping a laptop forever can match a loan policy just because both mention a laptop. Showing the source makes it easier to spot that gap.",
+      "cover": "/p0.webp",
+      "gallery": [],
+      "video": "",
+      "demo": "",
+      "github": "",
+      "featured": true,
+      "visible": true
+    },
+    {
+      "id": "dineout",
+      "title": "Smart DineOut Booking",
+      "category": "Web",
+      "stack": "JavaScript · Node.js · OpenStreetMap",
+      "summary": "Find a table in Surat and track a booking request through approval.",
+      "idea": "A restaurant can match your favourite cuisine and still be too far away or too small for your group. I built a search flow that checks area, cuisine and capacity together.",
+      "process": "Customers can compare restaurants, see directions and request a table. Each restaurant has its own booking view. An administrator reviews requests before approval.",
+      "notes": "A submitted request and a confirmed table are different stages. I stored the booking status alongside the customer details in CSV so the approval step stays visible.",
+      "cover": "/p1.webp",
+      "gallery": [],
+      "video": "",
+      "demo": "",
+      "github": "",
+      "featured": true,
+      "visible": true
+    },
+    {
+      "id": "chatbot",
+      "title": "Healthcare Chatbot",
+      "category": "AI",
+      "stack": "Python · LangChain · Streamlit",
+      "summary": "Explore a chat interface with separate modes for different kinds of questions.",
+      "idea": "I wanted to explore how the same chat interface could handle general questions, fitness and diet topics, and first aid information. This is a learning project for studying AI interfaces.",
+      "process": "A mode selector in Streamlit changes the prompt context. LangChain passes the request to the Groq API and the interface displays the generated reply. The project also uses SQLite.",
+      "notes": "Changing the prompt can change the style of an answer. It cannot verify medical accuracy. The prototype is for demonstration only.",
+      "cover": "/p2.webp",
+      "gallery": [],
+      "video": "",
+      "demo": "",
+      "github": "",
+      "featured": true,
+      "visible": true
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming",
+      "description": "Python, JavaScript, SQL, C, C++, Java",
+      "image": "",
+      "visible": true
+    },
+    {
+      "title": "AI applications",
+      "description": "LangChain, Groq API, Streamlit, prompt design",
+      "image": "",
+      "visible": true
+    },
+    {
+      "title": "Backend and data",
+      "description": "FastAPI, Node.js, SQLite, MySQL",
+      "image": "",
+      "visible": true
+    },
+    {
+      "title": "Automation",
+      "description": "n8n, CSV processing, email workflows",
+      "image": "",
+      "visible": true
+    },
+    {
+      "title": "Spoken languages",
+      "description": "Gujarati, Hindi, English",
+      "image": "",
+      "visible": true
+    }
+  ],
+  "education": [
+    {
+      "title": "B.E. in Information Technology",
+      "organization": "C.K. Pithawala College of Engineering and Technology, Surat",
+      "dates": "2024 to 2028 (expected)",
+      "description": "Gujarat Technological University",
+      "image": "",
+      "link": "",
+      "visible": true
+    }
+  ],
+  "experience": [],
+  "certificates": [],
+  "contact": {
+    "title": "Let’s talk.",
+    "message": "Have a project or internship in mind?",
+    "email": "kasabwalakrishna@gmail.com",
+    "phone": "",
+    "whatsapp": "",
+    "address": "Surat, India",
+    "emailButton": "Email me",
+    "copyButton": "Copy email"
+  },
+  "social": [],
+  "media": {
+    "cv": "/Krishna-Kasabwala.pdf"
+  },
+  "navigation": [
+    {
+      "id": "index",
+      "label": "Dashboard",
+      "visible": true
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "label": "About me",
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "visible": true
+    }
+  ],
+  "labels": {
+    "talk": "Let’s talk",
+    "footer": "© 2026 Krishna Kasabwala",
+    "projectsTitle": "Projects",
+    "all": "All projects",
+    "idea": "The idea",
+    "process": "How it works",
+    "notes": "Design notes",
+    "demo": "Live project",
+    "github": "Source code",
+    "video": "Watch demo",
+    "next": "Next project"
+  },
+  "theme": {
+    "accent": "#00735e",
+    "ink": "#0c1925",
+    "paper": "#ffffff",
+    "font": "DM Sans",
+    "motion": true
+  },
+  "seo": {
+    "title": "Krishna Kasabwala | Developer portfolio",
+    "description": "Explore AI tools and web projects by Krishna Kasabwala, an IT student in Surat.",
+    "keywords": "Krishna Kasabwala, AI, web developer, Surat",
+    "favicon": ""
+  }
+}
